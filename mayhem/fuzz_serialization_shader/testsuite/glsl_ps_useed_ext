@@ -1,0 +1,3 @@
+#extension GL_EXT_samplerless_texture_functions : enable
+layout(rgba8) /*format=rgba8*/ uniform image2D g_Img;
+void main(){}

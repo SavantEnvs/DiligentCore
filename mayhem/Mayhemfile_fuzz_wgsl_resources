@@ -1,0 +1,11 @@
+project: savantenvs/DiligentCore
+target: fuzz_wgsl_resources
+
+cmds:
+  - cmd: /mayhem/fuzz_wgsl_resources
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_wgsl_resources/testsuite

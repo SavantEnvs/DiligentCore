@@ -1,0 +1,11 @@
+project: savantenvs/DiligentCore
+target: fuzz_spirv_to_wgsl
+
+cmds:
+  - cmd: /mayhem/fuzz_spirv_to_wgsl
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_spirv_to_wgsl/testsuite

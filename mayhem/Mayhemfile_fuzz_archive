@@ -1,0 +1,13 @@
+project: savantenvs/DiligentCore
+target: fuzz_archive
+
+cmds:
+  - cmd: /mayhem/fuzz_archive
+    libfuzzer: true
+    timeout: 5
+    # Seed all.bin is >13 KB; Mayhem's default 8192-byte cap would truncate it.
+    max_length: 65536
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_archive/testsuite

@@ -1,0 +1,5 @@
+# Build context for mayhem/Dockerfile: keep .git, drop local build trees.
+build/
+mayhem/build-fuzz/
+mayhem/build-tests/
+mayhem/build-fuzz-wgsl/
